@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+
+
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/media.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-md bg-white">
+    <div class="container-xl">
+      <a class="navbar-brand d-flex align-items-center justify-content-between " href="index.html">
+        <div class="icon rounded-circle d-flex align-items-center justify-content-center ms-3 me-2">
+          <i class="fa-solid fa-utensils text-white"></i>
+        </div>
+        <div class="title">
+          <h1 class=" fw-bold fs-4 fs-lg-2 m-0">
+            What's For Dinner
+          </h1>
+          <p class=" small m-0">Your daily meal inspiration</p>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span><i class="fa-solid fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+        <div
+          class="d-flex flex-column align-items-lg-center align-items-md-center flex-lg-row flex-md-row mt-4 m-md-0 mt-lg-0 row-gap-3 m-4">
+          <div class="icon fs-5 me-3">
+            <i class="fa-solid fa-bookmark"></i>
+            <span class="d-md-none">Saved Recipes</span>
+          </div>
+          <div class="icon fs-5 me-3">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span class="d-md-none">Recent</span>
+          </div>
+          <div class="icon fs-5 me-3">
+            <i class="fa-solid fa-gear"></i>
+            <span class="d-md-none">Settings</span>
+          </div>
+          <div class="icon fs-5 me-3">
+            <img src="images/avatar-4.jpg" alt="Profile" class="rounded-circle">
+            <span class="d-md-none">Profile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="main" id="main">
+    <div class="container-xl">
+      <div class="card rounded-5 mb-3">
+        <div class="card-container row g-0">
+          <div class="col-lg-5 position-relative">
+            <div class="card-img">
+              <img src="" class=" object-fit-cover w-100 h-100" id="meal-image" alt="">
+            </div>
+
+            <div class="star-tag position-absolute bg-white rounded-pill">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-star fs-6"></i>
+                <span class="rate fw-semibold  " id="rating-average">4.8</span>
+                <span class="review " id="rating-quantity"></span>
+              </div>
+            </div>
+
+            <div class="stats-tag p-3 position-absolute">
+              <div class="row text-center ">
+                <div class="col">
+                  <i class="fa-solid fa-clock   mb-2"></i>
+                  <p class="m-0 st-tx ">Prep Time</p>
+                  <p class="m-0 st-num fw-bold  " id="prep-time-display"></p>
+                </div>
+                <div class="col">
+                  <i class="fa-solid fa-fire-burner  mb-2"></i>
+                  <p class="m-0 st-tx ">Cook Time</p>
+                  <p class="m-0 st-num fw-bold  " id="cook-time-display"></p>
+                </div>
+                <div class="col">
+                  <i class="fa-solid fa-users  mb-2"></i>
+                  <p class="m-0 st-tx ">Servings</p>
+                  <p class="m-0 st-num fw-bold  " id="servings-display"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7  overflow-y-auto p-lg-4 h-100">
+            <div class="card-body ">
+              <div class="d-flex flex-column flex-md-row align-items-start justify-content-between mb-3 gap-1">
+                <div class="order-1">
+                  <div class="d-flex align-items-center mb-3 gap-2">
+                    <span class="rounded-pill fw-semibold" id="difficulty-badge"></span>
+                    <span class="rounded-pill fw-semibold" id="category-badge"></span>
+                  </div>
+                  <h3 class="fw-bold mb-2" id="recipe-name"></h3>
+                  <p class="lead fw-normal" id="recipe-description"></p>
+                </div>
+                <div class="order order-0 order-md-2 align-self-end align-self-md-center  d-flex gap-2">
+                  <div class="d-flex align-items-center justify-content-center">
+                    <i class="fa-solid fa-bookmark"></i>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </div>
+                </div>
+              </div>
+              <div id="time-warning">
+                <div class="d-flex align-items-center">
+                  <i class="fa-solid fa-triangle-exclamation me-3"></i>
+                  <div>
+                    <p class="m-0 fw-semibold   ">
+                      Extended Preparation Time
+                    </p>
+                    <p>
+                      This recipe requires more than 45 minutes to prepare. Plan
+                      accordingly!
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="services-tabs-content">
+                <ul
+                  class="border-0 nav nav-tabs justify-content-center flex-nowrap overflow-hidden gap-lg-4 gap-md-2 nav-justified w-100"
+                  id="myTab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class=" nav-link fw-semibold d-flex align-items-center justify-content-center active "
+                      id="Ingredients-tab" data-bs-toggle="tab" data-bs-target="#Ingredients-tab-pane" type="button"
+                      role="tab" aria-controls="Ingredients-tab-pane" aria-selected="true"><i
+                        class="fa-solid fa-list-check me-2 flex-shrink-0"></i> <span
+                        class="text-truncate">Ingredients</span></button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="flex-grow-1 nav-link fw-semibold d-flex align-items-center justify-content-center"
+                      id="Instructions-tab" data-bs-toggle="tab" data-bs-target="#Instructions-tab-pane" type="button"
+                      role="tab" aria-controls="Instructions-tab-pane" aria-selected="false"><i
+                        class="fa-solid fa-book-open me-2 flex-shrink-0"></i> <span
+                        class="text-truncate">Instructions</span></button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold d-flex align-items-center justify-content-center"
+                      id="Nutrition-tab" data-bs-toggle="tab" data-bs-target="#Nutrition-tab-pane" type="button"
+                      role="tab" aria-controls="Nutrition-tab-pane" aria-selected="false"><i
+                        class="fa-solid fa-chart-pie me-2 flex-shrink-0"></i> <span
+                        class="text-truncate">Nutrition</span></button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold d-flex align-items-center justify-content-center" id="Chef-tab"
+                      data-bs-toggle="tab" data-bs-target="#Chef-tab-pane" type="button" role="tab"
+                      aria-controls="Chef-tab-pane" aria-selected="false"><i
+                        class="fa-solid fa-lightbulb me-2 flex-shrink-0"></i> <span class="text-truncate">Chef's
+                        Tips</span></button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tab-content mt-3">
+                <div class="pt-3 pb-5 tab-pane fade show active" id="Ingredients-tab-pane" role="tabpanel"
+                  aria-labelledby="Ingredients-tab" tabindex="0">
+
+                  <div class="ingredients-content">
+                    <ul class="d-flex flex-column gap-2 p-0" id="ingredients-list">
+                      <li class="d-flex align-items-start">
+                        <div
+                          class="rounded-circle d-flex align-items-center justify-content-center text-white fw-bold mt-0.5 me-3 flex-shrink-0">
+                        </div>
+                        <span class="text-muted"></span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-content">
+                <div class=" tab-pane fade" id="Instructions-tab-pane" role="tabpanel"
+                  aria-labelledby="Instructions-tab" tabindex="1">
+
+                  <div class="py-3 d-flex flex-column gap-2 " id="instructions-list">
+                    <div class="Instructions-content  d-flex align-items-start">
+                      <div
+                        class="num d-flex align-items-center justify-content-center text-white fw-bold me-3 flex-shrink-0">
+                      </div>
+                      <div class="tx flex-1 pt-2">
+                        <p></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-content">
+                <div class=" tab-pane fade" id="Nutrition-tab-pane" role="tabpanel" aria-labelledby="Nutrition-tab"
+                  tabindex="2">
+                  <div class="row row-cols-1 row-cols-md-2 g-2 w-100">
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-1 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-fire"></i>
+                          </div>
+                          <span class="fw-medium ">Calories</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="calories-value"></span>
+                      </div>
+                    </div>
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-2 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-dumbbell "></i>
+                          </div>
+                          <span class="fw-medium ">Protein</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="protein-value"></span>
+                      </div>
+                    </div>
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-3 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-wheat-awn"></i>
+                          </div>
+                          <span class="fw-medium ">Carbohydrates</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="carbohydrates-value"></span>
+                      </div>
+                    </div>
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-4 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-droplet "></i>
+                          </div>
+                          <span class="fw-medium ">Fat</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="fat-value"></span>
+                      </div>
+                    </div>
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-5 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-seedling  "></i>
+                          </div>
+                          <span class="fw-medium ">Fiber</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="fiber-value"></span>
+                      </div>
+                    </div>
+                    <div class="p-2">
+                      <div class="nut-content d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                          <div class="icon icon-6 d-flex align-items-center justify-content-center me-3">
+                            <i class="fa-solid fa-cube"></i>
+                          </div>
+                          <span class="fw-medium ">Sodium</span>
+                        </div>
+                        <span class="nut-content-tx fw-bold " id="sodium-value"></span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-content">
+                <div class=" tab-pane fade" id="Chef-tab-pane" role="tabpanel" aria-labelledby="Chef-tab" tabindex="3">
+
+                  <div class="py-3 d-flex flex-column gap-2" id="tips">
+                    <div class="Chef-content d-flex align-items-start">
+                      <i class="fa-solid fa-check-circle me-3 mt-1"></i>
+                      <p></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <button onclick="showRandomMeal()" id="try-another-btn" class="text-white fw-semibold border-0 mb-4 ms-4">
+                <i class="fa-solid fa-rotate me-1 me-md-2"></i>Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>

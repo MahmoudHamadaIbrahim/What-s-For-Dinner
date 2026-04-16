@@ -1,0 +1,58 @@
+@media (max-width: 576px) {
+  .navbar-brand .title h1 {
+    font-size: 1.1rem !important ;
+    font-weight: 550 !important;
+  }
+
+  .navbar-brand .title p {
+    font-size: 0.7rem !important;
+  }
+
+  .navbar-collapse .icon i,
+  .navbar-collapse .icon span {
+    font-size: var(--text-base) !important;
+  }
+
+  .main .card .stats-tag i {
+    font-size: var(--text-lg) !important;
+  }
+  .main .card .stats-tag p {
+    font-size: var(--text-xs) !important;
+  }
+
+  .main .card .card-img {
+    height: 400px;
+  }
+
+  .main .card .star-tag i,
+  .rate,
+  .review {
+    font-size: var(--text-xs) !important;
+  }
+
+  .main .card .services-tabs-content i,
+  .main .card .services-tabs-content span {
+    font-size: 0.8rem !important;
+  }
+
+  #recipe-name {
+    font-size: var(--text-xl) !important;
+    font-weight: 550 !important;
+  }
+
+  #recipe-description {
+    font-size: var(--text-xs) !important;
+  }
+
+}
+
+@media (min-width: 768px) {
+  .main .card .card-img {
+    height: 400px;
+  }
+
+  .navbar-toggler i {
+    display: none;
+  }
+}
+
