@@ -1,4 +1,5 @@
 🍽️ What's For Dinner?
+
 What's For Dinner is a fast, responsive, and interactive web application that allows users to explore a world of recipes. This project focuses on high-performance DOM manipulation and asynchronous API fetching using Pure JavaScript.
 
 🚀 Live Demo: https://what-s-for-dinner-mahmoud-hamada.vercel.app
