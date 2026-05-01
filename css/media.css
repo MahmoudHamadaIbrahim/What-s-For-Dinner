@@ -46,9 +46,10 @@
 
 }
 
-@media (min-width: 768px) {
+@media (min-width: 992px) {
   .main .card .card-img {
-    height: 400px;
+    height: 100%;
+    object-fit: cover;
   }
 
   .navbar-toggler i {
